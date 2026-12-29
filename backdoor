@@ -15,7 +15,7 @@ local IS_CLIENT, IS_SERVER = RunService:IsClient(), RunService:IsServer()
 -- If the table is empty {}, the GUI will not launch on the server for anyone.
 -- ============================================================================
 local TARGET_USERNAMES = {
-	"YourUsernameTypeHere",
+	"Pro_seka",
 	-- "Kamos1",
 	-- "Kamos2",
 }
